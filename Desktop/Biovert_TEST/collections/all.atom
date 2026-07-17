@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://www.biovert.net/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://www.biovert.net/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://www.biovert.net/collections/all.atom"/>
+  <title>BioVert</title>
+  <updated>2026-02-21T16:15:27+01:00</updated>
+  <author>
+    <name>BioVert</name>
+  </author>
+  <entry>
+    <id>https://www.biovert.net/products/15487399788617</id>
+    <published>2026-02-21T16:15:27+01:00</published>
+    <updated>2026-02-21T16:15:27+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/vermior%C2%AE-extrait-de-vermicompost-20l"/>
+    <title>Vermior® Extrait de Vermicompost 20L</title>
+    <s:type>Liquid Fertilizer</s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/1771686548981.jpg?v=1771686650"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong>Liquid Fertilizer<br>
+        <strong>Price: </strong>
+            20000.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Vermior2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://www.biovert.net/products/15487399788617</id>
+      <title>Default Title</title>
+      <s:price currency="DZD">20000.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.biovert.net/products/15487399198793</id>
+    <published>2026-02-21T16:12:06+01:00</published>
+    <updated>2026-02-21T16:12:06+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/algaverm%C2%AE-extrait-de-vermicompost-et-algues-marines-20l"/>
+    <title>Algaverm® Extrait de vermicompost et algues marines 20L</title>
+    <s:type>Liquid Fertilizer</s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/1771686548960.jpg?v=1771686650"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong>Liquid Fertilizer<br>
+        <strong>Price: </strong>
+            22000.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Algaverm2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://www.biovert.net/products/15487399198793</id>
+      <title>Default Title</title>
+      <s:price currency="DZD">22000.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.biovert.net/products/15422206771273</id>
+    <published>2025-11-20T14:43:03+01:00</published>
+    <updated>2025-11-20T14:43:03+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/algaverm-5l"/>
+    <title>Algaverm® Extrait de vermicompost et algues marines 5L</title>
+    <s:type>Liquid Fertilizer</s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/3_a3094119-c300-4b0f-83e0-26cf1ab93eeb.png?v=1769613890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong>Liquid Fertilizer<br>
+        <strong>Price: </strong>
+            7400.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>    </p>
+<p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Algaverm2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://www.biovert.net/products/15422206771273</id>
+      <title>5L</title>
+      <s:price currency="DZD">7400.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.biovert.net/products/15422206738505</id>
+    <published>2025-11-20T14:42:32+01:00</published>
+    <updated>2025-11-20T14:42:32+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/algaverm"/>
+    <title>Algaverm® Extrait de vermicompost et algues marines 1L</title>
+    <s:type>Liquid Fertilizer</s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Gemini_Generated_Image_ptktacptktacptkt.png?v=1769613890"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong>Liquid Fertilizer<br>
+        <strong>Price: </strong>
+            2200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Algaverm2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://www.biovert.net/products/15422206738505</id>
+      <title>1L</title>
+      <s:price currency="DZD">2200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.biovert.net/products/15422203985993</id>
+    <published>2025-11-20T13:45:18+01:00</published>
+    <updated>2025-11-20T13:45:18+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/vermior%C2%AE-extrait-de-vermicompost-5l"/>
+    <title>Vermior® Extrait de Vermicompost 5L</title>
+    <s:type></s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/1_a1a681fc-97bb-4ab8-b97b-f8e133380945.png?v=1769613864"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            6900.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Vermior2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Sample Product</s:tag>
+    <s:variant>
+      <id>https://www.biovert.net/products/15422203985993</id>
+      <title>5L</title>
+      <s:price currency="DZD">6900.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://www.biovert.net/products/15419557675081</id>
+    <published>2025-11-12T11:43:00+01:00</published>
+    <updated>2025-11-12T11:43:00+01:00</updated>
+    <link rel="alternate" type="text/html" href="https://www.biovert.net/products/plants-example-product-4"/>
+    <title>Vermior® Extrait de Vermicompost 1L</title>
+    <s:type>Liquid Fertilizer</s:type>
+    <s:vendor>BioVert</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/1769014197190.png?v=1769613821"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>BioVert<br>
+        <strong>Type: </strong>Liquid Fertilizer<br>
+        <strong>Price: </strong>
+            2100.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><img src="https://cdn.shopify.com/s/files/1/0960/2298/6825/files/Vermior2.png?v=1778160268" alt=""></p>
+<p>.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Sample Product</s:tag>
+    <s:variant>
+      <id>https://www.biovert.net/products/15419557675081</id>
+      <title>1L</title>
+      <s:price currency="DZD">2100.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
